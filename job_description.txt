@@ -1,0 +1,3 @@
+We are hiring an AI Engineer with strong Python skills.
+Experience in NLP, resume parsing, and LLM-based systems is required.
+Cloud deployment experience is a plus.

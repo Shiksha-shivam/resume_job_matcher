@@ -1,0 +1,4 @@
+AI Developer with experience in Python, Machine Learning, NLP, and Computer Vision.
+Worked on resume screening systems and semantic similarity models.
+Experience with Gemini and LLM APIs.
+Familiar with Git and basic cloud concepts.
