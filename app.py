@@ -5,13 +5,13 @@ from pypdf import PdfReader
 from google import genai
 import os
 
-# ---------- CONFIG ----------
-# client = genai.Client(api_key=os.environ["AIzaSyBRnQ1ER1sVIXB59Bos7IM4-8XV-42Uu9I"])
+# CONFIG ----------
+
 client = genai.Client(
-    api_key="AIzaSyBRnQ1ER1sVIXB59Bos7IM4-8XV-42Uu9I"
+    api_key="YOUR_API_KEY"
 )
 
-# OR: client = genai.Client(api_key="YOUR_API_KEY")
+
 
 # ---------- FUNCTIONS ----------
 def read_pdf(file):
